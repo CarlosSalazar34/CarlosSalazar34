@@ -24,7 +24,7 @@
 
 ## <p align="center">🧠 About me</p>
 
-Computer Science student at **UCAB** with **4 years programming**. I build web and mobile products end to end — **Python/FastAPI** on the backend, **React/Next.js** on the frontend — and I'm especially into **data analysis** and **AI-powered automation**.
+Computer Science student at **UCAB** with **5 years programming**. I build web and mobile products end to end — **Python/FastAPI** on the backend, **React/Next.js** on the frontend — and I'm especially into **data analysis** and **AI-powered automation**.
 
 🌱 Currently going deeper into system design and AI agents · 💬 Ask me about Python, FastAPI, React or Next.js · 📂 My work lives in my [portfolio](https://carlossalazarapp.vercel.app)
 
